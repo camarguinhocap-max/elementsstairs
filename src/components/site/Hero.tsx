@@ -37,8 +37,7 @@ export function Hero() {
       <div className="absolute inset-0" style={{ transform: `translate3d(0, ${offset}px, 0)` }}>
         <img
           src={images.hero}
-          alt=""
-          aria-hidden="true"
+          alt="Custom staircase remodel by Element Home Remodeling in Central Florida"
           fetchPriority="high"
           decoding="async"
           className="absolute inset-0 h-[112%] w-full object-cover"

@@ -27,8 +27,7 @@ export function PageHero({
       {typeof image === "string" ? (
         <img
           src={image}
-          alt=""
-          aria-hidden="true"
+          alt={title}
           fetchPriority="high"
           className={heroImageClass}
         />
@@ -39,8 +38,7 @@ export function PageHero({
             src={image.src}
             srcSet={image.jpgSrcSet}
             sizes={heroImageSizes}
-            alt=""
-            aria-hidden="true"
+            alt={title}
             fetchPriority="high"
             loading="eager"
             decoding="async"

@@ -16,7 +16,7 @@ import { FinalCta } from "@/components/site/FinalCta";
 import { ContactSection } from "@/components/site/ContactSection";
 import { servicesWithPages } from "@/lib/site-data";
 
-const title = "Oak Wood Staircases & Home Remodeling in Central Florida | Element Home Remodeling";
+const title = "Oak Stairs & Remodeling, Central Florida | Element Home Remodeling";
 const description =
   "Element Home Remodeling builds custom oak wood staircases, stair remodeling, and general home remodeling — kitchens, bathrooms, carpentry, painting — for Ocala, Orlando and Gainesville, FL.";
 
